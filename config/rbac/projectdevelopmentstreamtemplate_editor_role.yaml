@@ -1,4 +1,9 @@
 # permissions for end users to edit projectdevelopmentstreamtemplates.
+# Transitive privilege: templates embed Application, Component, ImageRepository,
+# IntegrationTestScenario, and ReleasePlan bodies that the controller applies
+# with its service account (server-side apply with force field ownership). Grant
+# this role only to principals already trusted with appstudio.redhat.com write
+# in that namespace.
 apiVersion: rbac.authorization.k8s.io/v1
 kind: ClusterRole
 metadata:
