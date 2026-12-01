@@ -1,4 +1,10 @@
 # permissions for end users to edit projectdevelopmentstreams.
+# Transitive privilege: the controller applies ProjectDevelopmentStreamTemplate
+# output using its service account (server-side apply with force field ownership),
+# so this role effectively grants create/update of Application, Component,
+# ImageRepository, IntegrationTestScenario, and ReleasePlan
+# (appstudio.redhat.com) in the same namespace. Grant only to principals already
+# trusted with write access to those kinds in that namespace.
 apiVersion: rbac.authorization.k8s.io/v1
 kind: ClusterRole
 metadata:
