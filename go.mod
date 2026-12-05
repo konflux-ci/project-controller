@@ -9,7 +9,7 @@ require (
 	github.com/konflux-ci/image-controller v0.0.0-20261124083921-6171b3e24c72
 	github.com/konflux-ci/integration-service v0.0.0-20261029165049-252be6df555b
 	github.com/konflux-ci/release-service v0.0.0-20261113085544-46488d998d96
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
