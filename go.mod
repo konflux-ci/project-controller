@@ -25,7 +25,7 @@ replace github.com/google/cel-go => github.com/google/cel-go v0.31.0
 // Pin knative.dev/pkg to avoid breaking changes with newer versions.
 // Knative migrated to OpenTelemetry.
 // knative.dev/pkg/metrics is required by Tekton but not available anymore.
-replace knative.dev/pkg => knative.dev/pkg v0.0.0-20261123011003-3a0c08ddeaa2
+replace knative.dev/pkg => knative.dev/pkg v0.0.0-20261130212613-b55b570322fe
 
 require (
 	cel.dev/expr v0.25.3 // indirect
