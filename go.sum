@@ -188,8 +188,8 @@ github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 h1:C3w9PqII01/Oq
 github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822/go.mod h1:+n7T8mK8HuQTcFwEeznm/DIxMOiR9yIdICNftLE1DvQ=
 github.com/onsi/ginkgo/v2 v2.38.0 h1:kKIXBVu8Leer+emS1ibLtG1oF3Pk4fRRwOpcoBy1vPc=
 github.com/onsi/ginkgo/v2 v2.38.0/go.mod h1:g2QOFkfSCmiM4V6Vid5+ncrIvGhyeiyFwAM7bCwzAJg=
-github.com/onsi/gomega v1.45.0 h1:xpeWdsohlUzRxFUutPre5uxBMq/Nf/P4WjkD652KCsc=
-github.com/onsi/gomega v1.45.0/go.mod h1:vBqSWf+GIMFRzr/kB1YAXm/6xEIPEBSUaxo2FuZUFRo=
+github.com/onsi/gomega v1.47.3 h1:hYPIObUZlPhaLLx0JQ/pabQRleDpwFv3UDeoggO3AUU=
+github.com/onsi/gomega v1.47.3/go.mod h1:1AlNjg7LlWHAPZ1sb4dQZajlE80od5Z2gJzxToZVsxk=
 github.com/operator-framework/operator-lib v0.19.0 h1:az6ogYj21rtU0SF9uYctRLyKp2dtlqTsmpfehFy6Ce8=
 github.com/operator-framework/operator-lib v0.19.0/go.mod h1:KxycAjFnHt0DBtHmH3Jm7yHcY5sdrshPKTqM/HKAQ08=
 github.com/pjbgf/sha1cd v0.7.0 h1:ZRNPKHj+gfkLBf0KJv/p1Hmz+7bqCT5o311YX0nq+DA=
