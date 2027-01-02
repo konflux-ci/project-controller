@@ -9,8 +9,8 @@ require (
 	github.com/konflux-ci/image-controller v0.0.0-20261221162818-da84fea10b90
 	github.com/konflux-ci/integration-service v0.0.0-20261220041214-c95a321911cd
 	github.com/konflux-ci/release-service v0.0.0-20261113085544-46488d998d96
-	github.com/onsi/ginkgo/v2 v2.40.4
-	github.com/onsi/gomega v1.47.4
+	github.com/onsi/ginkgo/v2 v2.41.1
+	github.com/onsi/gomega v1.47.7
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
 	k8s.io/client-go v11.0.0+incompatible
@@ -71,7 +71,7 @@ require (
 	github.com/google/cel-go v0.31.0 // indirect
 	github.com/google/gnostic-models v0.7.1 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
+	github.com/google/pprof v0.0.0-20261226191747-6a9d7e0fa8d5 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.32.0 // indirect
 	github.com/hashicorp/errwrap v1.1.0 // indirect
