@@ -10,7 +10,7 @@ require (
 	github.com/konflux-ci/integration-service v0.0.0-20261220041214-c95a321911cd
 	github.com/konflux-ci/release-service v0.0.0-20261113085544-46488d998d96
 	github.com/onsi/ginkgo/v2 v2.40.4
-	github.com/onsi/gomega v1.47.4
+	github.com/onsi/gomega v1.47.7
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
 	k8s.io/client-go v11.0.0+incompatible
